@@ -177,7 +177,7 @@ P=[('about','사이트 소개','행사 뽑기 놀이터가 무엇이고 어떤 �
 <ul><li>항목: 이름 또는 업체명, 이메일, 문의 내용</li><li>목적: 문의 확인과 답장</li><li>보관: 답장을 마친 뒤 1년 안에 삭제합니다.</li><li>처리 위탁과 국외 이전: 문의는 미국의 폼 서비스 Formspree를 거쳐 전달됩니다. 동의하지 않을 수 있으며, 이 경우 문의 폼을 쓸 수 없습니다.</li></ul>
 <h2>외부 서비스</h2>
 <p>아래 서비스는 화면을 표시하는 과정에서 IP 주소나 브라우저 정보를 받을 수 있고, 쿠키를 사용할 수 있습니다.</p>
-<ul><li><b>Disqus:</b> 댓글과 댓글창 광고. <a href="https://help.disqus.com/en/articles/1717103-disqus-privacy-policy">Disqus 개인정보처리방침</a></li><li><b>Google Fonts, Teachable Machine:</b> 글꼴과 판독 모델을 내려받습니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></li><li><b>Cloudflare:</b> 사이트를 제공하는 서버입니다. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a></li></ul>
+<ul><li><b>Disqus:</b> 댓글과 댓글창 광고. <a href="https://help.disqus.com/en/articles/1717103-disqus-privacy-policy">Disqus 개인정보처리방침</a></li><li><b>Google Fonts, Teachable Machine:</b> 글꼴과 판독 모델을 내려받습니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></li><li><b>Google 애널리틱스:</b> 방문 수, 본 페이지, 기기 종류, 대략적인 지역 같은 이용 통계를 쿠키로 수집합니다. 명단, 생일, 사진은 포함하지 않습니다. <a href="https://tools.google.com/dlpage/gaoptout?hl=ko">수집 거부 방법</a></li><li><b>Cloudflare:</b> 사이트를 제공하는 서버입니다. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a></li></ul>
 <h2>광고와 쿠키</h2>
 <p>이 사이트는 Google 애드센스를 사용합니다. Google을 비롯한 제3자 광고 사업자가 쿠키를 사용해, 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 보여 줍니다.</p>
 <ul><li>맞춤 광고는 <a href="https://adssettings.google.com">Google 광고 설정</a>에서 끌 수 있습니다.</li><li>자세한 내용은 <a href="https://policies.google.com/technologies/ads?hl=ko">Google의 광고 쿠키 사용 안내</a>에서 볼 수 있습니다.</li><li>브라우저 설정에서 쿠키를 막을 수 있습니다. 막아도 추첨 도구는 쓸 수 있지만 댓글이 보이지 않을 수 있습니다.</li></ul>
@@ -191,13 +191,20 @@ P=[('about','사이트 소개','행사 뽑기 놀이터가 무엇이고 어떤 �
 
 F='https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Gowun+Dodum&display=swap'
 FOOT='<footer class="site"><div class="in"><nav aria-label="사이트 안내"><a href="/">처음으로</a><a href="/#guides">이용 가이드</a><a href="/about">사이트 소개</a><a href="/privacy">개인정보처리방침</a><a href="/terms">이용안내</a><a href="/#partner">문의</a></nav><p>행사 뽑기 놀이터. 복권 판매나 구매 대행을 하지 않는 무료 추첨 도구 모음입니다.</p></div></footer>'
+GTM='''<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WL8PZSG3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+'''
 AD='<meta name="google-adsense-account" content="ca-pub-5031576399453705">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5031576399453705" crossorigin="anonymous"></script>'
 def page(slug,title,desc,body,extra='',canon=True):
     e=html.escape
     c=f'<link rel="canonical" href="{SITE}/{slug}">\n<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="article"><meta property="og:url" content="{SITE}/{slug}">' if canon else '<meta name="robots" content="noindex">'
     open(f'public/{slug}.html','w').write(f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>{e(title)} | 행사 뽑기 놀이터</title>
+{GTM}<title>{e(title)} | 행사 뽑기 놀이터</title>
 <meta name="description" content="{e(desc)}">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#3a0524">
 {c}
