@@ -177,7 +177,7 @@ P=[('about','사이트 소개','행사 뽑기 놀이터가 무엇이고 어떤 �
 <ul><li>항목: 이름 또는 업체명, 이메일, 문의 내용</li><li>목적: 문의 확인과 답장</li><li>보관: 답장을 마친 뒤 1년 안에 삭제합니다.</li><li>처리 위탁과 국외 이전: 문의는 미국의 폼 서비스 Formspree를 거쳐 전달됩니다. 동의하지 않을 수 있으며, 이 경우 문의 폼을 쓸 수 없습니다.</li></ul>
 <h2>외부 서비스</h2>
 <p>아래 서비스는 화면을 표시하는 과정에서 IP 주소나 브라우저 정보를 받을 수 있고, 쿠키를 사용할 수 있습니다.</p>
-<ul><li><b>Disqus:</b> 댓글과 댓글창 광고. <a href="https://help.disqus.com/en/articles/1717103-disqus-privacy-policy">Disqus 개인정보처리방침</a></li><li><b>Google Fonts, Teachable Machine:</b> 글꼴과 판독 모델을 내려받습니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></li><li><b>Google 애널리틱스:</b> 방문 수, 본 페이지, 기기 종류, 대략적인 지역 같은 이용 통계를 쿠키로 수집합니다. 명단, 생일, 사진은 포함하지 않습니다. <a href="https://tools.google.com/dlpage/gaoptout?hl=ko">수집 거부 방법</a></li><li><b>Cloudflare:</b> 사이트를 제공하는 서버입니다. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a></li></ul>
+<ul><li><b>Disqus:</b> 댓글과 댓글창 광고. <a href="https://help.disqus.com/en/articles/1717103-disqus-privacy-policy">Disqus 개인정보처리방침</a></li><li><b>Google Fonts, Teachable Machine:</b> 글꼴과 판독 모델을 내려받습니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></li><li><b>Google 애널리틱스:</b> 방문 수, 본 페이지, 기기 종류, 대략적인 지역 같은 이용 통계를 쿠키로 수집합니다. 명단, 생일, 사진은 포함하지 않습니다. <a href="https://tools.google.com/dlpage/gaoptout?hl=ko">수집 거부 방법</a></li><li><b>Microsoft Clarity:</b> 화면을 누른 위치, 스크롤, 이동 과정을 기록해 사이트를 개선하는 데 씁니다. 쿠키를 사용하며, 명단과 추첨 결과, 생일, 판독 사진, 문의 내용은 기록되지 않도록 가림 처리했습니다. <a href="https://privacy.microsoft.com/ko-kr/privacystatement">Microsoft 개인정보처리방침</a></li><li><b>Cloudflare:</b> 사이트를 제공하는 서버입니다. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a></li></ul>
 <h2>광고와 쿠키</h2>
 <p>이 사이트는 Google 애드센스를 사용합니다. Google을 비롯한 제3자 광고 사업자가 쿠키를 사용해, 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 보여 줍니다.</p>
 <ul><li>맞춤 광고는 <a href="https://adssettings.google.com">Google 광고 설정</a>에서 끌 수 있습니다.</li><li>자세한 내용은 <a href="https://policies.google.com/technologies/ads?hl=ko">Google의 광고 쿠키 사용 안내</a>에서 볼 수 있습니다.</li><li>브라우저 설정에서 쿠키를 막을 수 있습니다. 막아도 추첨 도구는 쓸 수 있지만 댓글이 보이지 않을 수 있습니다.</li></ul>
@@ -196,6 +196,13 @@ GTM='''<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WL8PZSG
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zzhp9u0tvt");
 </script>
 '''
 AD='<meta name="google-adsense-account" content="ca-pub-5031576399453705">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5031576399453705" crossorigin="anonymous"></script>'

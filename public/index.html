@@ -6,6 +6,13 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zzhp9u0tvt");
+</script>
 <title>행사 뽑기 놀이터</title>
 <meta name="claude:search" content="행사에서 쓰는 뽑기 도구 여섯 가지와 사진으로 보는 강아지상·고양이상 판독기를 모은 한국어 페이지. 생일 운세 로또, 이름 공이 부딪히며 떨어지는 순위 경주(마블 레이스), 행운 룰렛, 팀 나누기, 사다리 타기, 경품 번호 추첨기가 있고 명단과 결과가 브라우저에 저장된다. 분홍·주황·청록 오로라 배경과 유리 카드, 제휴 문의 폼이 있다.">
 <meta name="description" content="이름 공 떨어뜨리기, 룰렛, 팀 나누기, 사다리 타기, 경품 번호 추첨을 설치 없이 쓰는 무료 행사 추첨 사이트. 진행 요령과 공정하게 뽑는 방법도 안내합니다.">
@@ -37,7 +44,7 @@
 <div class="in" style="padding-bottom:16px"><section class="glass" id="talk"><h2>방문자 댓글</h2><p>행사 후기나 바라는 점을 남겨 주세요.</p>
 <div class="talk"><div id="disqus_thread">댓글을 불러오는 중이에요…</div><noscript>댓글을 보려면 자바스크립트를 켜 주세요.</noscript></div></section></div>
 <div class="in" style="padding-bottom:36px"><section class="glass wide ask" id="partner"><h2>제휴 문의</h2><p>광고, 협업, 콘텐츠 제휴를 기다립니다. 남겨 주신 이메일로 답장드려요.</p>
-<form id="ask" action="https://formspree.io/f/myejlloq" method="POST">
+<form id="ask" data-clarity-mask="true" action="https://formspree.io/f/myejlloq" method="POST">
 <label class="half" for="qn">이름 또는 업체명<input id="qn" name="name" required maxlength="80" autocomplete="organization"></label>
 <label class="half" for="qe">이메일<input id="qe" name="email" type="email" required maxlength="120" autocomplete="email"></label>
 <label for="qm">제휴 내용<textarea id="qm" name="message" required maxlength="3000"></textarea></label>
@@ -49,7 +56,7 @@
 
 <section class="view" id="v-lotto" hidden><div class="top"><div class="in">
 <div class="glass"><h2 class="big">생일 운세 로또</h2><p>타고난 날과 오늘의 기운을 맞춰 번호 5게임을 뽑아 드려요.</p>
-<form id="f">
+<form id="f" data-clarity-mask="true">
 <fieldset class="cal"><legend>생일</legend>
 <label><input type="radio" name="cal" id="solar" checked>양력</label><label><input type="radio" name="cal" id="lunar">음력</label></fieldset>
 <div class="ymd"><select id="y" aria-label="태어난 해"></select><select id="m" aria-label="태어난 달"></select><select id="d" aria-label="태어난 날"></select></div>
@@ -72,7 +79,7 @@
 <path d="M160 194Q120 220 112 262M240 194Q284 220 290 262" fill="none" stroke="url(#au)" stroke-width="8" stroke-linecap="round"/><rect x="128" y="176" width="144" height="23" rx="11.5" fill="url(#au)"/><path d="M102 258h20l7 44H95ZM280 258h20l7 44h-34Z" fill="url(#cy)"/>
 <g id="stars" fill="#fff"></g>
 </svg></div></div></div>
-<div class="in bento"><section class="glass wide" id="res"><h2 id="who"></h2><p id="sub"></p>
+<div class="in bento"><section class="glass wide" id="res"><h2 id="who" data-clarity-mask="true"></h2><p id="sub" data-clarity-mask="true"></p>
 <ol class="games" id="games"></ol>
 <div class="act"><button id="again">다시 뽑기</button><button id="copy">번호 복사</button></div></section>
 <section class="glass luck"><h2 id="ft"></h2><p id="fx"></p><p id="best"></p></section>
@@ -81,37 +88,37 @@
 <p class="in foot">막대가 길수록 그 끝자리 번호가 더 자주 뽑혀요. 같은 생일이라도 날짜가 바뀌면 번호가 달라집니다. 재미로 보는 운세이며, 어떤 번호든 1등 확률은 약 814만분의 1로 같습니다. 복권을 판매하거나 구매를 대행하지 않으며, 19세 미만은 복권을 살 수 없습니다. <a href="/guide-lotto">번호가 만들어지는 방법</a></p></section>
 
 <!-- 공 · 룰렛 · 팀 · 사다리가 함께 쓰는 명단 (app.js가 현재 화면으로 옮김) -->
-<section class="glass" id="roster"><h2>참가 명단</h2><div class="two">
+<section class="glass" id="roster" data-clarity-mask="true"><h2>참가 명단</h2><div class="two">
 <div><label class="fld" for="cnt">행사 인원</label><div class="step"><button class="sub" id="dec" aria-label="한 명 줄이기">−</button><input type="number" id="cnt" min="2" max="200" inputmode="numeric"><button class="sub" id="inc" aria-label="한 명 늘리기">+</button></div><p class="hint" id="rinfo" role="status"></p></div>
 <div><label class="fld" for="names">이름 (한 줄에 한 명, 또는 쉼표로 구분)<textarea id="names" placeholder="홍길동&#10;김영희"></textarea></label><button class="sub" id="wipe">이름 모두 지우기</button></div></div></section>
 
 <section class="view" id="v-balls" hidden><div class="in tool">
 <div><h2>이름 공 떨어뜨리기</h2><p class="hint"><a href="/guide-balls">사용법과 뽑는 원리 보기</a></p><div class="ctl"><label for="win">당첨 인원<input type="number" id="win" min="1" max="200" inputmode="numeric"></label>
 <button class="main" id="bgo">시작</button><button class="sub" id="bfast">2배속</button><button class="sub" id="bskip">결과 바로 보기</button><button class="sub" id="bsnd">소리 켜기</button><button class="sub" id="bfull">전체 화면</button></div></div>
-<div class="stagebox" id="race"><canvas id="rc" role="img" aria-label="이름 공 경주 화면"></canvas><div id="hit" role="status"></div></div>
-<div class="glass"><h2>순위</h2><p id="rsub"></p><ol class="rank" id="rank"></ol><div class="ctl"><button class="sub" id="bnext">당첨자 빼고 다시</button><button class="sub" id="ball">전원 다시</button><button class="sub" id="bcopy">순위 복사</button></div></div>
+<div class="stagebox" id="race" data-clarity-mask="true"><canvas id="rc" role="img" aria-label="이름 공 경주 화면"></canvas><div id="hit" role="status"></div></div>
+<div class="glass"><h2>순위</h2><p id="rsub"></p><ol class="rank" id="rank" data-clarity-mask="true"></ol><div class="ctl"><button class="sub" id="bnext">당첨자 빼고 다시</button><button class="sub" id="ball">전원 다시</button><button class="sub" id="bcopy">순위 복사</button></div></div>
 </div></section>
 
 <section class="view" id="v-wheel" hidden><div class="in tool"><h2>행운 룰렛</h2><p class="hint"><a href="/guide-wheel">사용법과 뽑는 원리 보기</a></p>
-<div class="wh"><canvas id="wheel" role="img" aria-label="룰렛"></canvas><div class="glass"><p>당첨</p><p class="result" id="wres" role="status">돌려 주세요</p>
+<div class="wh"><canvas id="wheel" data-clarity-mask="true" role="img" aria-label="룰렛"></canvas><div class="glass"><p>당첨</p><p class="result" id="wres" data-clarity-mask="true" role="status">돌려 주세요</p>
 <div class="ctl"><button class="main" id="wgo">돌리기</button><label class="chk" for="wout"><input type="checkbox" id="wout">뽑힌 항목은 빼기</label></div>
-<p class="hint" id="whist"></p><button class="sub" id="wreset">기록 지우기</button></div></div>
+<p class="hint" id="whist" data-clarity-mask="true"></p><button class="sub" id="wreset">기록 지우기</button></div></div>
 <div class="glass"><label class="chk" for="wcus"><input type="checkbox" id="wcus">명단 대신 상품·벌칙을 직접 적기</label><label class="fld" for="witems" id="wbox">항목 (한 줄에 하나)<textarea id="witems"></textarea></label></div>
 </div></section>
 
 <section class="view" id="v-teams" hidden><div class="in tool"><div><h2>팀 나누기</h2><p class="hint"><a href="/guide-teams">사용법과 뽑는 원리 보기</a></p><div class="ctl"><label for="tn">팀 수<input type="number" id="tn" min="2" max="10" inputmode="numeric"></label><button class="main" id="tgo">팀 나누기</button><button class="sub" id="tcopy">결과 복사</button></div></div>
-<div class="stagebox"><canvas id="tc" role="img" aria-label="이름 공이 팀 바구니로 떨어지는 화면"></canvas></div><div class="teams" id="tl"></div></div></section>
+<div class="stagebox"><canvas id="tc" data-clarity-mask="true" role="img" aria-label="이름 공이 팀 바구니로 떨어지는 화면"></canvas></div><div class="teams" id="tl" data-clarity-mask="true"></div></div></section>
 
 <section class="view" id="v-ladder" hidden><div class="in tool"><div><h2>사다리 타기</h2><p class="hint"><a href="/guide-ladder">사용법과 뽑는 원리 보기</a></p><div class="ctl"><button class="main" id="lnew">새 사다리</button><button class="sub" id="lall">모두 보기</button><button class="sub" id="lcopy">결과 복사</button></div><p class="hint" id="linfo"></p></div>
-<div class="glass"><div id="lad"></div></div><div class="glass"><h2>결과</h2><ol class="rank" id="lres"></ol></div>
+<div class="glass"><div id="lad" data-clarity-mask="true"></div></div><div class="glass"><h2>결과</h2><ol class="rank" id="lres" data-clarity-mask="true"></ol></div>
 <div class="glass"><label class="fld" for="litems">도착 항목 (한 줄에 하나, 모자라면 '꽝'으로 채움)<textarea id="litems"></textarea></label></div></div></section>
 
 <section class="view" id="v-prize" hidden><div class="in tool"><div><h2>경품 번호 추첨기</h2><p class="hint"><a href="/guide-prize">사용법과 뽑는 원리 보기</a></p><div class="ctl"><label for="p1">시작 번호<input type="number" id="p1" min="0" max="99999" inputmode="numeric"></label><label for="p2">끝 번호<input type="number" id="p2" min="0" max="99999" inputmode="numeric"></label><label for="pk">한 번에<input type="number" id="pk" min="1" max="20" inputmode="numeric"></label><button class="main" id="pgo">추첨</button></div></div>
 <div class="glass"><div class="nums" id="pn" role="status"></div></div><div class="glass"><h2>뽑힌 번호</h2><p id="pinfo"></p><ol class="rank" id="ph"></ol><div class="ctl"><button class="sub" id="preset">처음부터 다시</button></div></div></div></section>
 <section class="view" id="v-pet" hidden><div class="in tool"><div><h2>강아지상·고양이상 판독기</h2><p class="hint"><a href="/guide-pet">사용법과 뽑는 원리 보기</a></p><p class="hint">얼굴이 가운데 크게 나온 사진이 가장 잘 됩니다. 사진은 이 기기 안에서만 분석하고 어디에도 보내거나 저장하지 않습니다.</p></div>
-<div class="wh"><div><div class="stagebox face" id="fbox"><div id="fnone"><svg viewBox="0 0 120 120"  aria-hidden="true"><path d="M22 34Q8 40 12 74Q16 92 30 82Q36 60 40 40Z" fill="#8a4b1c"/><path d="M98 34Q112 40 108 74Q104 92 90 82Q84 60 80 40Z" fill="#8a4b1c"/><ellipse cx="60" cy="62" rx="38" ry="40" fill="#f0b266"/><ellipse cx="60" cy="80" rx="20" ry="16" fill="#fff3dc"/><circle cx="45" cy="56" r="6" fill="#2b0a10"/><circle cx="75" cy="56" r="6" fill="#2b0a10"/><circle cx="47" cy="54" r="2" fill="#fff"/><circle cx="77" cy="54" r="2" fill="#fff"/><ellipse cx="60" cy="72" rx="8" ry="6" fill="#2b0a10"/><path d="M52 86Q60 104 68 86Z" fill="#ff5a7a"/></svg><svg viewBox="0 0 120 120"  aria-hidden="true"><path d="M22 58L20 14L50 30ZM98 58L100 14L70 30Z" fill="#7b8299"/><path d="M28 44L27 26L42 34ZM92 44L93 26L78 34Z" fill="#ff9dbb"/><ellipse cx="60" cy="64" rx="41" ry="37" fill="#aab1c6"/><path d="M54 28L60 42L66 28Z" fill="#7b8299"/><ellipse cx="44" cy="60" rx="8" ry="9" fill="#ffdc4a"/><ellipse cx="76" cy="60" rx="8" ry="9" fill="#ffdc4a"/><ellipse cx="44" cy="60" rx="3" ry="8" fill="#2b0a10"/><ellipse cx="76" cy="60" rx="3" ry="8" fill="#2b0a10"/><path d="M55 73H65L60 79Z" fill="#ff5a7a"/><path d="M60 79Q54 88 48 82M60 79Q66 88 72 82M30 74L8 70M30 80L10 84M90 74L112 70M90 80L110 84" fill="none" stroke="#2b0a10" stroke-width="2.5" stroke-linecap="round"/></svg><p>사진을 고르거나 여기로 끌어다 놓으세요</p></div><canvas id="fc" width="640" height="640" role="img" aria-label="판독할 사진" hidden></canvas><video id="fv" playsinline muted hidden></video></div>
+<div class="wh"><div><div class="stagebox face" id="fbox" data-clarity-mask="true"><div id="fnone"><svg viewBox="0 0 120 120"  aria-hidden="true"><path d="M22 34Q8 40 12 74Q16 92 30 82Q36 60 40 40Z" fill="#8a4b1c"/><path d="M98 34Q112 40 108 74Q104 92 90 82Q84 60 80 40Z" fill="#8a4b1c"/><ellipse cx="60" cy="62" rx="38" ry="40" fill="#f0b266"/><ellipse cx="60" cy="80" rx="20" ry="16" fill="#fff3dc"/><circle cx="45" cy="56" r="6" fill="#2b0a10"/><circle cx="75" cy="56" r="6" fill="#2b0a10"/><circle cx="47" cy="54" r="2" fill="#fff"/><circle cx="77" cy="54" r="2" fill="#fff"/><ellipse cx="60" cy="72" rx="8" ry="6" fill="#2b0a10"/><path d="M52 86Q60 104 68 86Z" fill="#ff5a7a"/></svg><svg viewBox="0 0 120 120"  aria-hidden="true"><path d="M22 58L20 14L50 30ZM98 58L100 14L70 30Z" fill="#7b8299"/><path d="M28 44L27 26L42 34ZM92 44L93 26L78 34Z" fill="#ff9dbb"/><ellipse cx="60" cy="64" rx="41" ry="37" fill="#aab1c6"/><path d="M54 28L60 42L66 28Z" fill="#7b8299"/><ellipse cx="44" cy="60" rx="8" ry="9" fill="#ffdc4a"/><ellipse cx="76" cy="60" rx="8" ry="9" fill="#ffdc4a"/><ellipse cx="44" cy="60" rx="3" ry="8" fill="#2b0a10"/><ellipse cx="76" cy="60" rx="3" ry="8" fill="#2b0a10"/><path d="M55 73H65L60 79Z" fill="#ff5a7a"/><path d="M60 79Q54 88 48 82M60 79Q66 88 72 82M30 74L8 70M30 80L10 84M90 74L112 70M90 80L110 84" fill="none" stroke="#2b0a10" stroke-width="2.5" stroke-linecap="round"/></svg><p>사진을 고르거나 여기로 끌어다 놓으세요</p></div><canvas id="fc" width="640" height="640" role="img" aria-label="판독할 사진" hidden></canvas><video id="fv" playsinline muted hidden></video></div>
 <div class="ctl"><input type="file" id="ffile" accept="image/*" hidden><button class="main" id="fpick">사진 고르기</button><button class="sub" id="fcam">카메라 켜기</button><button class="sub" id="fclr" hidden>사진 지우기</button></div></div>
-<div class="glass"><p>판독 결과</p><p class="result" id="fres" role="status">누구를 닮았을까요?</p><p id="ftxt"></p><div id="fbars"></div><div class="ctl"><button class="sub" id="fcopy" hidden>결과 복사</button></div><p class="hint">재미로 보는 결과입니다. 사진의 각도와 조명에 따라 달라질 수 있어요.</p></div></div></div></section>
+<div class="glass"><p>판독 결과</p><p class="result" id="fres" data-clarity-mask="true" role="status">누구를 닮았을까요?</p><p id="ftxt" data-clarity-mask="true"></p><div id="fbars" data-clarity-mask="true"></div><div class="ctl"><button class="sub" id="fcopy" hidden>결과 복사</button></div><p class="hint">재미로 보는 결과입니다. 사진의 각도와 조명에 따라 달라질 수 있어요.</p></div></div></div></section>
 </main>
 <!--foot--><footer class="site"><div class="in"><nav aria-label="사이트 안내"><a href="/">처음으로</a><a href="/#guides">이용 가이드</a><a href="/about">사이트 소개</a><a href="/privacy">개인정보처리방침</a><a href="/terms">이용안내</a><a href="/#partner">문의</a></nav><p>행사 뽑기 놀이터. 복권 판매나 구매 대행을 하지 않는 무료 추첨 도구 모음입니다.</p></div></footer><!--/foot-->
 <script src="matter.min.js"></script><script src="lotto.js"></script><script src="app.js"></script><script src="comments.js"></script><script src="pet.js"></script><script src="balls.js"></script>
