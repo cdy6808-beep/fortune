@@ -139,7 +139,7 @@ P=[('about','사이트 소개','행사 뽑기 놀이터가 무엇이고 어떤 �
 
 F='https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Gowun+Dodum&display=swap'
 FOOT='<footer class="site"><div class="in"><nav aria-label="사이트 안내"><a href="/">처음으로</a><a href="/#guides">이용 가이드</a><a href="/about">사이트 소개</a><a href="/privacy">개인정보처리방침</a><a href="/terms">이용안내</a><a href="/#partner">문의</a></nav><p>행사 뽑기 놀이터. 복권 판매나 구매 대행을 하지 않는 무료 추첨 도구 모음입니다.</p></div></footer>'
-AD='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5031576399453705" crossorigin="anonymous"></script>'
+AD='<meta name="google-adsense-account" content="ca-pub-5031576399453705">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5031576399453705" crossorigin="anonymous"></script>'
 def page(slug,title,desc,body,extra='',canon=True):
     e=html.escape
     c=f'<link rel="canonical" href="{SITE}/{slug}">\n<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="article"><meta property="og:url" content="{SITE}/{slug}">' if canon else '<meta name="robots" content="noindex">'
