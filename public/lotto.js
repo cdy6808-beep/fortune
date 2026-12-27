@@ -77,7 +77,7 @@ const Q=['qn','qe','qm'];
 $('ask').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=$('asked');$('send').disabled=true;m.textContent='보내는 중이에요…';
   try{const a=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
     if(!a.ok)throw 0;f.reset();m.textContent='문의가 접수됐어요. 고맙습니다!'}
-  catch{m.innerHTML='보내지 못했어요. 적은 내용은 그대로 있으니 잠시 뒤 다시 시도하거나 <a href="https://fortune.cyg5020.workers.dev/">사이트</a>에서 보내 주세요.'}
+  catch{m.innerHTML='보내지 못했어요. 적은 내용은 그대로 있으니 잠시 뒤 다시 시도하거나 <a href="https://event-fortune.pages.dev/">사이트</a>에서 보내 주세요.'}
   $('send').disabled=false});
 function start(s){
   s?.q?.forEach((v,i)=>$(Q[i]).value=v);

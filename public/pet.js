@@ -23,7 +23,7 @@ async function judge(src,w,h,mirror){
     if(close)say('반반 매력',`${t.n}과 ${p[1].n}이 거의 비슷해요. 볼수록 새로운 얼굴입니다.`);
     else say(`${t.n} ${pc(t.v)}%`,t.k?SAY[t.k][t.v>=.75?0:1]:'');
     $('fbars').innerHTML=p.map(q=>`<div class="row"><b>${esc(q.n)}</b><div class="tr"><div class="bar" style="--c:${HUE[q.k]};width:${q.v*100}%"></div></div><span>${pc(q.v)}%</span></div>`).join('');
-    text=`나는 ${close?'강아지상 반, 고양이상 반':`${t.n} ${pc(t.v)}%`}! 행사 뽑기 놀이터에서 테스트해 보세요. https://fortune.cyg5020.workers.dev/#pet`;
+    text=`나는 ${close?'강아지상 반, 고양이상 반':`${t.n} ${pc(t.v)}%`}! 행사 뽑기 놀이터에서 테스트해 보세요. https://event-fortune.pages.dev/#pet`;
     $('fcopy').hidden=false;confetti()
   }catch(e){if(me===job){console.warn(e);say('판독하지 못했어요','인터넷 연결을 확인하고 사진을 다시 골라 주세요.')}}
 }

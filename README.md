@@ -16,5 +16,5 @@
 | `guide-*.html`, `about`, `privacy`, `terms` | 안내 글과 정책. `build/pages.py`로 만듦 |
 | `matter.min.js` | 물리 엔진 Matter.js 0.20.0 (MIT) |
 
-`main`에 올리면 Cloudflare가 사이트를 자동 배포합니다.
+`main`에 올리면 Cloudflare Pages가 https://event-fortune.pages.dev 에 자동 배포합니다.
 2026-12-27에 `Choi-ai-study` 저장소에서 옮겨 왔습니다. 이전 커밋 기록은 그 저장소에 있습니다.

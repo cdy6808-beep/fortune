@@ -1,6 +1,6 @@
 // Disqus 댓글. 숨은 화면에서는 크기 계산이 틀어지므로 메인 화면이 처음 보일 때 한 번만 불러온다.
 window.disqus_config=function(){
-  this.page.url='https://fortune.cyg5020.workers.dev/'; // 바꾸면 기존 댓글과 연결이 끊긴다
+  this.page.url='https://event-fortune.pages.dev/'; // 바꾸면 기존 댓글과 연결이 끊긴다
   this.page.identifier='home';
   this.page.title='행사 뽑기 놀이터';
   this.language='ko';
