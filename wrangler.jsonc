@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers 정적 사이트 설정: public 폴더를 그대로 서비스
+  // name은 Cloudflare Worker 이름과 같아야 함
+  "name": "fortune",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
